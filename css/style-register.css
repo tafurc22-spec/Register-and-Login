@@ -1,0 +1,87 @@
+body { background-color: #0b0f19; color: #f3f4f6; font-family: system-ui, sans-serif; }
+
+/* 1. TÍTULOS PRINCIPALES Y SUSTRATOS HTML (Agregado para tu estructura) */
+h2, .h2 { 
+    color: #ffffff !important; 
+}
+p { 
+    color: #9ca3af !important; /* Gris claro para subtítulos */
+}
+label, .form-label {
+    color: #f3f4f6 !important; /* Blanco suave para "Nombre", "Apellido", etc. */
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+    display: inline-block;
+}
+
+/* 2. TARJETA */
+.card {
+    border: 1px solid #1f2937;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    background: #111827;
+}
+
+/* 3. BOTÓN PRINCIPAL */
+.btn-primary { 
+    background-color: #3b82f6; border-color: #3b82f6; 
+    font-weight: 600; border-radius: 6px; color: #ffffff;
+}
+.btn-primary:hover { background-color: #2563eb; border-color: #2563eb; }
+
+/* 4. INPUTS Y AUTOCOMPLETADO (Ajustado) */
+.form-control, .form-select {
+    background-color: #1f2937 !important; border-color: #374151; color: #ffffff !important;
+}
+/* Placeholders: un poco más suaves para que no parezca que el campo ya está escrito */
+.form-control::placeholder {
+    color: #9ca3af;
+    opacity: 1;
+}
+.form-control:focus, .form-select:focus {
+    background-color: #1f2937 !important; color: #fff !important;
+    border-color: #3b82f6; box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+/* Truco para que Chrome no te pinte el fondo de blanco al autocompletar */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus {
+    -webkit-text-fill-color: #ffffff !important;
+    -webkit-box-shadow: 0 0 0px 1000px #1f2937 inset !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* 5. SEGURIDAD Y REGLAS DE CONTRASEÑA */
+.btn-ver {
+    border: 1px solid #374151; border-left: none;
+    background-color: #1f2937; color: #e5e7eb;
+    cursor: pointer; padding: 0 12px; border-radius: 0 6px 6px 0;
+}
+.btn-ver:hover { color: #3b82f6; }
+.input-group .form-control { border-radius: 6px 0 0 6px !important; }
+
+#barraFuerza {
+    height: 6px; border-radius: 3px; width: 0%;
+    transition: width 0.3s, background-color 0.3s;
+}
+.lista-reglas {
+    list-style: none; padding: 0; margin: 10px 0 0;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px;
+}
+.lista-reglas li {
+    font-size: 0.75rem; 
+    color: #9ca3af; /* Equilibrado: Gris claro para reglas pendientes (así no compiten con los títulos) */
+    display: flex; align-items: center; gap: 5px; transition: color 0.2s;
+}
+.lista-reglas li.cumplida { 
+    color: #34d399 !important; /* Verde esmeralda de alto contraste cuando se cumple */
+    font-weight: 500;
+} 
+.lista-reglas li .icono { font-size: 0.75rem; font-weight: bold; }
+
+.seccion-titulo {
+    font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em;
+    color: #ffffff !important; /* Mantenido: Blanco puro para "DATOS PERSONALES", "SEGURIDAD" */
+    font-weight: 700; margin: 1.2rem 0 0.6rem;
+}

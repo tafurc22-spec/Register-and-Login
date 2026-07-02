@@ -1,0 +1,15 @@
+body { background-color: #f0f2f5; }
+        .navbar { background: linear-gradient(135deg, #118a95, #4a047a); }
+        .card {
+            border: none; border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .card-bienvenida {
+            background: linear-gradient(135deg, #118a95, #4a047a);
+        }
+        .badge-sesion {
+            background: linear-gradient(135deg, #118a95, #4a047a); color: white;
+            padding: 4px 12px; border-radius: 99px; font-size: 0.8rem;
+        }
+        .dato-label { font-size: 0.75rem; color: #000000; margin-bottom: 2px; }
+        .dato-valor { font-weight: 600; font-size: 0.95rem; }
